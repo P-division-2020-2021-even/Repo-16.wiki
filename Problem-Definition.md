@@ -7,7 +7,7 @@ A player is taking part in a table tennis tournament and wants to prepare even i
 |------|-----------|---------|---------------------------|
 |1.|Should the machine be automatic or semi automatic?|Semi automatic| Objective|
 |2.|What should it launch?|A table tennis ball| Function|
-|3.|How many balls should be launched per minute?|Nearly 10|Objective|
+|3.|How many balls should be launched per minute?|Nearly 20|Objective|
 |4.|What should be the dimensions?|36cm x 39cm x 39cm|Constraint|
 |5.|Weight of the machine?|Should be less than 10 kgs| Constraint|
 |6.|Should the machine be user-friendly?|Yes| Objective|
@@ -28,7 +28,12 @@ A player is taking part in a table tennis tournament and wants to prepare even i
               Table 2: Observation from a literature survey
 |Sl.no.| Observation from Surveys| Requirements|
 |------|-------------------------|-------------|
-
+|1.| Cost| Should be built with minimum budget|
+|2.|Portability| It should be portable, small, and convenient to carry|
+|3.|Duration of work| It should work for 2hrs continuously|
+|4.|No. of balls to be thrown| 	Nearly 20|
+|5.| Type of machine| Semi automatic|
+	
 
 
 
