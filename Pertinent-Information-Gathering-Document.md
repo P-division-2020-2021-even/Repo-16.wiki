@@ -12,3 +12,10 @@
   ###         * Badminton shuttlecock launching machine.
   ###         * DIY Rocket Launcher .
 
+## 3.DIY project webpages related to your project(links are given below):
+
+              * https://www.arduino.cc/en/main/create
+              * https://www.engineering.com/story/arduino-launches-iot-cloud-service
+              * https://www.techzine.eu/news/infrastructure/44389/arduino-launches-new-modular-platform-for-iot-development/
+              * https://gritlab.org/arduino/
+              * https://microcontrollerslab.com/arduino-programming-tutorial-beginners/
