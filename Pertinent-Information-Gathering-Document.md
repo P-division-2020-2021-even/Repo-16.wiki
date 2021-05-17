@@ -27,7 +27,11 @@
          
  
 
-|   Sl. No|
+|Sl. No.| Components or Parts used| Mechanism/working Principle Identified |Links|
+|-------|-------------------------|----------------------------------------|-----|
+|       | Electronics/ Mechanical |                                        |     |
+
+       
 
  
 
