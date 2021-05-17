@@ -19,3 +19,7 @@
               * https://www.techzine.eu/news/infrastructure/44389/arduino-launches-new-modular-platform-for-iot-development/
               * https://gritlab.org/arduino/
               * https://microcontrollerslab.com/arduino-programming-tutorial-beginners/
+              * https://www.instructables.com/
+              * https://www.mechatronics.com/
+              * https://www.engineersgarage.com/
+              * https://forums.adafruit.com/
