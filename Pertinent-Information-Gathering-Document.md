@@ -31,11 +31,14 @@
 |-------|-------------------------|----------------------------------------|-----|
 |       | Electronics/ Mechanical |                                        |     |
 
+## 5. Direct solutions for need statements:
+## 6.Ideas for project:
+## 7. Cost estimation:
 
 
 
-
-|Si. No| |Styling Guide| Example|
+###   Table 2. Styling Guide
+|Si. No| Styling Guide| Example|
 |------|---------------|--------|
 
 
