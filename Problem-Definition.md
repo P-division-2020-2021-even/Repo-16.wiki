@@ -44,10 +44,23 @@ A player is taking part in a table tennis tournament and wants to prepare even i
 |4.| Machine should be portable, small, and convenient to carry|
 |5.| Machine should be durable|
 |6.| Machine should not throw the ball at the same point|
- 
-	
 
+## 1.4 Identifying constraints:
+|Sl. No.| Constraints|
+|1.| Machine should have dimension 36cm x 39cm x 39cm|
+|2.| Weight of machine should not exceed 10kgs|
+|3.| Cost of the machine should not be more than 5000 rupees|
+|4.| Speed of the ball should be at least 25km/hr|
+|5.| Range should be less than 2.74 m long and 1.525 m wide|
+|6.| Machine should work for at least 2hrs|
 
+## 1.5 Establish functions:
+|1.| It should launch a table tennis ball|
+|2.| Machine should be able to Should generate top spin, backspin ,as well as any combination of those and side spin|
+|3.| It should indicate if there is no ball in the machine|
+|4.| Machine should be able to launch at different angles| 
+|5.|
+The  user  sholu  
 
 
 
