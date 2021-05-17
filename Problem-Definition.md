@@ -11,7 +11,7 @@ A player is taking part in a table tennis tournament and wants to prepare even i
 |4.|What should be the dimensions?|36cm x 39cm x 39cm|Constraint|
 |5.|Weight of the machine?|Should be less than 10 kgs| Constraint|
 |6.|Should the machine be user-friendly?|Yes| Objective|
-|7.|Should the falling point be fixed?|No| Function|
+|7.|Should the falling point be fixed?|No| Objective|
 |8.| How much should be the cost of the machine?|Not more than 5000|Constraint|
 |9.|Should the ball spin?|Should generate top spin, backspin ,as well as any combination of those and side spin| Function|
 |10.|Should it be portable or fixed?|It should be portable, small, and convenient to carry| Objective|
@@ -33,6 +33,18 @@ A player is taking part in a table tennis tournament and wants to prepare even i
 |3.|Duration of work| It should work for 2hrs continuously|
 |4.|No. of balls to be thrown| 	Nearly 20|
 |5.| Type of machine| Semi automatic|
+
+## 1.3 Identifying objectives:
+            Table 3: Objectives identified
+|Sl. No.| Objectives|
+|-------|-----------|
+|1.| Machine should be semi automatic|
+|2.| It should throw nearly 20 balls per min|
+|3.| Machine should be user-friendly and easy to use|
+|4.| Machine should be portable, small, and convenient to carry|
+|5.| Machine should be durable|
+|6.| Machine should not throw the ball at the same point|
+ 
 	
 
 
