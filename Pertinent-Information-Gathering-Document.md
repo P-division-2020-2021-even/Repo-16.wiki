@@ -23,3 +23,4 @@
               * https://www.mechatronics.com/
               * https://www.engineersgarage.com/
               * https://forums.adafruit.com/
+## 4. The Components & Sub-components Do We Feel Needed For Our Project:
