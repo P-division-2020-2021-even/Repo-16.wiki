@@ -1,3 +1,20 @@
 |Sr No.| QUESTIONS | ANSWERS | OBJECT/FUNCTION/CONSTRAINT|
 |------|-----------|---------|---------------------------|
-|1.|Should the machine be automatic or semi automatic?|
+|1.|Should the machine be automatic or semi automatic?|Semi automatic| Objective|
+|2.|What should it launch?|A table tennis ball| Function|
+|3.|How many balls should be launched per minute?|Nearly 10|Objective|
+|4.|What should be the dimensions?|36cm x 39cm x 39cm|Constraint|
+|5.|Weight of the machine?|Should be less than 10 kgs| Constraint|
+|6.|Should the machine be user friendly?|Yes| Objective|
+|7.|Should the falling point be fixed?|No| Function|
+|8.|How much should be the cost of machine?|Not more than 5000|Constraint|
+|9.|Should the ball spin?|Should generate top spin, back spin ,as well as any combination of those and side spin| Function|
+|10.|Should it be portable or fixed?|It should be portable ,small and convenient to carry| Objective|
+|11.|What should be the speed of the ball?|At least 25km/hr| Constraint|
+|12.|What should be the range?|2.74 m width should be | Constraint|
+|13.|How long should the machine work?|It should work for 2hrs continuously| Constraint|
+|14.|Should it indicate the end of balls?|It should indicate if there is no ball in the machine| Function|
+|15.|Should it be durable?|Yes| Objective|
+|16.|Should it launch at an angle?|Yes| Function|
+|17.|Should be able to adjust the speed of the ball?|Yes| Function|
+|18.|Should be able to measure the speed of the player| Yes| Function|
