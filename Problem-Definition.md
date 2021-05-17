@@ -1,14 +1,8 @@
-## Need Statement
+## Need Statement:
 A player is taking part in a table tennis tournament and wants to prepare even in the absence of the coach. So, the player wants a automatic table tennis ball launching machine.
 
-
-
-
-
-
-
-                      Table 1: Questions and answers
-
+## 1.1 Question and answer
+            Table 1: Questions and answers
 |Sr No.| QUESTIONS | ANSWERS | OBJECT/FUNCTION/CONSTRAINT|
 |------|-----------|---------|---------------------------|
 |1.|Should the machine be automatic or semi automatic?|Semi automatic| Objective|
@@ -29,3 +23,17 @@ A player is taking part in a table tennis tournament and wants to prepare even i
 |16.|Should it launch at an angle?|Yes| Function|
 |17.|Should be able to adjust the speed of the ball?|Yes| Function|
 |18.|Should be able to measure the speed of the player| Yes| Function|
+
+##  Basic survey and requirements:
+              Table 2: Observation from a literature survey
+|Sl.no.| Observation from Surveys| Requirements|
+|------|-------------------------|-------------|
+
+
+
+
+
+
+
+
+
