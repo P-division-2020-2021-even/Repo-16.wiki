@@ -1,3 +1,10 @@
+
+
+
+
+
+
+
 |Sr No.| QUESTIONS | ANSWERS | OBJECT/FUNCTION/CONSTRAINT|
 |------|-----------|---------|---------------------------|
 |1.|Should the machine be automatic or semi automatic?|Semi automatic| Objective|
@@ -5,11 +12,11 @@
 |3.|How many balls should be launched per minute?|Nearly 10|Objective|
 |4.|What should be the dimensions?|36cm x 39cm x 39cm|Constraint|
 |5.|Weight of the machine?|Should be less than 10 kgs| Constraint|
-|6.|Should the machine be user friendly?|Yes| Objective|
+|6.|Should the machine be user-friendly?|Yes| Objective|
 |7.|Should the falling point be fixed?|No| Function|
-|8.|How much should be the cost of machine?|Not more than 5000|Constraint|
-|9.|Should the ball spin?|Should generate top spin, back spin ,as well as any combination of those and side spin| Function|
-|10.|Should it be portable or fixed?|It should be portable ,small and convenient to carry| Objective|
+|8.| How much should be the cost of the machine?|Not more than 5000|Constraint|
+|9.|Should the ball spin?|Should generate top spin, backspin ,as well as any combination of those and side spin| Function|
+|10.|Should it be portable or fixed?|It should be portable, small, and convenient to carry| Objective|
 |11.|What should be the speed of the ball?|At least 25km/hr| Constraint|
 |12.|What should be the range?|2.74 m long and 1.525 m wide | Constraint|
 |13.|How long should the machine work?|It should work for 2hrs continuously| Constraint|
