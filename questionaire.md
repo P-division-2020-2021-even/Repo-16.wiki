@@ -11,7 +11,7 @@
 |9.|Should the ball spin?|Should generate top spin, back spin ,as well as any combination of those and side spin| Function|
 |10.|Should it be portable or fixed?|It should be portable ,small and convenient to carry| Objective|
 |11.|What should be the speed of the ball?|At least 25km/hr| Constraint|
-|12.|What should be the range?|2.74 m width should be | Constraint|
+|12.|What should be the range?|2.74 m long and 1.525 m wide | Constraint|
 |13.|How long should the machine work?|It should work for 2hrs continuously| Constraint|
 |14.|Should it indicate the end of balls?|It should indicate if there is no ball in the machine| Function|
 |15.|Should it be durable?|Yes| Objective|
