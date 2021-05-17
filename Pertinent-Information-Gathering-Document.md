@@ -30,8 +30,8 @@
 |Sl. No.| Components or Parts used| Mechanism/working Principle Identified |Links|
 |-------|-------------------------|----------------------------------------|-----|
 |       | Electronics/ Mechanical |                                        |     |
-
-## 5. Direct solutions for need statements:
+|1      |DC motor                 |Faraday's principle of electromagnetism |https://www.allaboutcircuits.com/news/a-basic-guide-to-dc-motors-types-of-motors-operation-modes-and-their-applications/#:~:text=Operating%20Principle,placed%20in%20a%20magnetic%20field.
+|2      |Servo motor              |PWM ( Pulse Width Modulation ) principle|https://engineering.eckovation.com/servo-motor-types-working-principle-explained/#:~:text=Principle%20of%20working%20%3A,(potentiometer)%20and%20some%20gears.
 ## 6.Ideas for project:
 ## 7. Cost estimation:
 
