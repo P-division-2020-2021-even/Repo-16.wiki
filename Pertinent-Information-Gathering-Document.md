@@ -39,7 +39,7 @@
 
 
 ## 5. The Direct Solutions Are Available For The Given Need Statements:
-##    1.DIY Rocket Launcher using Arduino  
+##    1.DIY Rocket Launcher
 
 ![](https://858866.smushcdn.com/1870411/wp-content/uploads/2021/04/rocket-launcher-1.jpg?lossy=1&strip=1&webp=1)
 
@@ -55,7 +55,8 @@
 
    ![](https://64.media.tumblr.com/9af24814b159b4e2b7a64ec68c1ddc73/tumblr_pl2q6jWMdc1wkec1jo1_1280.jpg)
        
-###  the task was to design the launching mechanism that consists of the two DC motors, two motor arms, and the slide that guides the shuttlecock to the spinning wheels. (the citation link is provided below). Shuttlecock launcher that was built on a Machine Design Project course at Aalto University. The machine was designed and built as a group project. My task was to design the launching mechanism that consists of the two DC motors, two motor arms, and the slide that guides the shuttlecock to the spinning wheels. The largest challenge was the violent vibrations caused by the cheap unbalanced wheels. Had we had a little more time we probably would have turned our own wheels on a lathe. In the end, we had to run the motors at half their rated voltage but the launcher worked quite nicely. The documentation of the project can be found here:
+###  the task was to design the launching mechanism that consists of the two DC motors, two motor arms, and the slide that guides the shuttlecock to the spinning wheels. (the citation link is provided below). Shuttlecock launcher that was built on a Machine Design Project course at Aalto University. The machine was designed and built as a group project. My task was to design the launching mechanism that consists of the two DC motors, two motor arms, and the slide that guides the shuttlecock to the spinning wheels. The largest challenge was the violent vibrations caused by the cheap unbalanced wheels. Had we had a little more time we probably would have turned our own wheels on a lathe. In the end, we had to run the motors at half their rated voltage but the launcher worked quite nicely. The documentation of the project can be found here
+
 
 
  
@@ -63,7 +64,8 @@
    *  https://viljamip.com/post/181872338458/shuttlecock-launcher-that-was-built-on-a-machine
 
  
-
- 
+##  6. Calculated cost estimation for the existing solution.
+      *  the calculated cost for DIY Rocket Launcher approximately 3500 Rs.
+      *  the calculated cost for Shuttlecock launching machine approximately 4000 Rs.
 
  
