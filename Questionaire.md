@@ -1,4 +1,5 @@
 ## Need Statement
+A player is taking part in a table tennis tournament and wants to prepare even in the absence of the coach. So, the player wants a automatic ball launching machine.
 
 
 
