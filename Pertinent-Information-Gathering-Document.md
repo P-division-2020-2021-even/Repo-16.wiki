@@ -65,7 +65,7 @@
 
  
 ##  6. Calculated cost estimation for the existing solution.
-      *  the calculated cost for DIY Rocket Launcher approximately 3500 Rs.
-      *  the calculated cost for Shuttlecock launching machine approximately 4000 Rs.
+###       *  the calculated cost for DIY Rocket Launcher approximately 3500 Rs.
+###       *  the calculated cost for the Shuttlecock launching machine approximately 4000 Rs.
 
  
