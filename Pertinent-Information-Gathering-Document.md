@@ -9,7 +9,7 @@
    ###        * Collect information about existing products.
 
 ## 2.The Existing Solutions To The Problem:
-  ###         * .
+  ###         * Shuttlecock launching machine.
   ###         * DIY Rocket Launcher .
 
 ## 3.DIY project webpages related to your project(links are given below):
@@ -39,18 +39,28 @@
 
 
 ## 5. The Direct Solutions Are Available For The Given Need Statements:
-###    1.DIY Rocket Launcher using Arduino  
+##    1.DIY Rocket Launcher using Arduino  
 
 ![](https://858866.smushcdn.com/1870411/wp-content/uploads/2021/04/rocket-launcher-1.jpg?lossy=1&strip=1&webp=1)
 
-DIY Rocket Launcher using Arduino. Using this you can control the direction as well as launch the rocket one by one using your mobile phone(citation link is provided below)
+### DIY Rocket Launcher using Arduino. Using this you can control the direction as well as launch the rocket one by one using your mobile phone(citation link is provided below)DIY Rocket Launcher Components Needed
+### Rocket Launcher Arduino
+### The first thing you need is to select an Arduino board. For this project, I’ll be using this Arduino Nano 33 IoT. This enables us to control the launcher using your mobile phone. Arduino Nano 33 IOT
+### SSRS, Rockets, Matchsticks, Blade, Insulation Tape,pc, rocket mount.
 
-https://rootsaid.com/diy-rocket-launcher-arduino/
+     * https://rootsaid.com/diy-rocket-launcher-arduino/
+  
+##    2.Shuttlecock launching machine
+
+
+   ![](https://64.media.tumblr.com/9af24814b159b4e2b7a64ec68c1ddc73/tumblr_pl2q6jWMdc1wkec1jo1_1280.jpg)
        
+###  the task was to design the launching mechanism that consists of the two DC motors, two motor arms, and the slide that guides the shuttlecock to the spinning wheels. (the citation link is provided below). Shuttlecock launcher that was built on a Machine Design Project course at Aalto University. The machine was designed and built as a group project. My task was to design the launching mechanism that consists of the two DC motors, two motor arms, and the slide that guides the shuttlecock to the spinning wheels. The largest challenge was the violent vibrations caused by the cheap unbalanced wheels. Had we had a little more time we probably would have turned our own wheels on a lathe. In the end, we had to run the motors at half their rated voltage but the launcher worked quite nicely. The documentation of the project can be found here:
+
 
  
 
- 
+   *  https://viljamip.com/post/181872338458/shuttlecock-launcher-that-was-built-on-a-machine
 
  
 
