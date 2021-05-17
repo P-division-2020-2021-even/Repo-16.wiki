@@ -22,7 +22,7 @@ A player is taking part in a table tennis tournament and wants to prepare even i
 |15.|Should it be durable?|Yes| Objective|
 |16.|Should it launch at an angle?|Yes| Function|
 |17.|Should be able to adjust the speed of the ball?|Yes| Function|
-|18.|Should be able to measure the speed of the player| Yes| Function|
+|18.|Should be able to measure the speed of the ball with which player hits?| Yes| Function|
 
 ##  Basic survey and requirements:
               Table 2: Observation from a literature survey
@@ -47,6 +47,7 @@ A player is taking part in a table tennis tournament and wants to prepare even i
 
 ## 1.4 Identifying constraints:
 |Sl. No.| Constraints|
+|-------|------------|
 |1.| Machine should have dimension 36cm x 39cm x 39cm|
 |2.| Weight of machine should not exceed 10kgs|
 |3.| Cost of the machine should not be more than 5000 rupees|
@@ -55,12 +56,15 @@ A player is taking part in a table tennis tournament and wants to prepare even i
 |6.| Machine should work for at least 2hrs|
 
 ## 1.5 Establish functions:
+|sl. No.| Functions|
+|-------|----------|
 |1.| It should launch a table tennis ball|
 |2.| Machine should be able to Should generate top spin, backspin ,as well as any combination of those and side spin|
 |3.| It should indicate if there is no ball in the machine|
 |4.| Machine should be able to launch at different angles| 
-|5.|
-The  user  sholu  
+|5.| The user should be able to adjust the speed of the ball|
+|6.| Machine Should be able to measure the speed of the ball with which player hits|
+
 
 
 
