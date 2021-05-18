@@ -46,6 +46,8 @@ A player is taking part in a table tennis tournament and wants to prepare even i
 |6.| Machine should not throw the ball at the same point|
 
 ## 1.4 Identifying constraints:
+        Table 3: Constraints identified
+
 |Sl. No.| Constraints|
 |-------|------------|
 |1.| Machine should have dimension 36cm x 39cm x 39cm|
@@ -56,6 +58,7 @@ A player is taking part in a table tennis tournament and wants to prepare even i
 |6.| Machine should work for at least 2hrs|
 
 ## 1.5 Establish functions:
+        Table 3: Functions identified
 |Sl. No.| Functions|
 |-------|----------|
 |1.| It should launch a table tennis ball|
