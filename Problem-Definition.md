@@ -68,14 +68,14 @@ Design a semiautomatic table tennis ball throwing machine, which is easy to use,
 |Sl. No.| Functions|
 |-------|----------|
 |1.| It should launch a table tennis ball|
-|2.| Machine should be able to Should generate top spin, backspin ,as well as any combination of those and side spin|
+|2.| Machine should be able to generate top spin, backspin ,as well as any combination of those and side spin|
 |3.| It should indicate if there is no ball in the machine|
-|4.| Machine should be able to launch at different angles| 
+|4.| Machine should be able to launch ball at different angles| 
 |5.| The user should be able to adjust the speed of the ball|
 |6.| Machine Should be able to measure the speed of the ball with which player hits|
 
 ### Problem definition version 1.3:
-Design a semiautomatic table tennis ball throwing machine, which is easy to use, durable, portable and should able to throw at least 20 balls per min. Machine should not exceed the weight of 10 Kgs, cost of the machine should be less than 5000 rupees, should have the dimension of 36cm x 39cm x 39cm, should be able to throw the ball with at least 25km/hr,  should at least work continuously for 2hrs, should have the range less than 2.74 m long and 1.525 m wide. Machine 
+Design a semiautomatic table tennis ball throwing machine, which is easy to use, durable, portable and should able to throw at least 20 balls per min. Machine should not exceed the weight of 10 Kgs, cost of the machine should be less than 5000 rupees, should have the dimension of 36cm x 39cm x 39cm, should be able to throw the ball with at least 25km/hr,  should at least work continuously for 2hrs, should have the range less than 2.74 m long and 1.525 m wide. Machine should be able to generate top spin, backspin ,as well as any combination of those and side spin, should be able to indicate if there is no ball in the machine, should be able to launch at different angles, should be able to measure the speed of the ball with which the player hits, should be able to adjust the speed of the ball.
 
 
 
