@@ -56,7 +56,7 @@ A player is taking part in a table tennis tournament and wants to prepare even i
 |6.| Machine should work for at least 2hrs|
 
 ## 1.5 Establish functions:
-|sl. No.| Functions|
+|Sl. No.| Functions|
 |-------|----------|
 |1.| It should launch a table tennis ball|
 |2.| Machine should be able to Should generate top spin, backspin ,as well as any combination of those and side spin|
