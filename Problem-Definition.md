@@ -75,7 +75,7 @@ Design a semiautomatic table tennis ball throwing machine, which is easy to use,
 |6.| Machine Should be able to measure the speed of the ball with which player hits|
 
 ### Problem definition version 1.3:
-Design a semiautomatic table tennis ball throwing machine, which is easy to use, durable, portable and should able to throw at least 20 balls per min. Machine should not exceed the weight of 10 Kgs, cost of the machine should be less than 5000 rupees, should have the dimension of 36cm x 39cm x 39cm, should be able to throw the ball with at least 25km/hr,  should at least work continuously for 2hrs, should have the range less than 2.74 m long and 1.525 m wide. Machine
+Design a semiautomatic table tennis ball throwing machine, which is easy to use, durable, portable and should able to throw at least 20 balls per min. Machine should not exceed the weight of 10 Kgs, cost of the machine should be less than 5000 rupees, should have the dimension of 36cm x 39cm x 39cm, should be able to throw the ball with at least 25km/hr,  should at least work continuously for 2hrs, should have the range less than 2.74 m long and 1.525 m wide. Machine 
 
 
 
