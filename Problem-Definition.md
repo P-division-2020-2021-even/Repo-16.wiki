@@ -24,7 +24,7 @@ A player is taking part in a table tennis tournament and wants to prepare even i
 |17.|Should be able to adjust the speed of the ball?|Yes| Function|
 |18.|Should be able to measure the speed of the ball with which player hits?| Yes| Function|
 
-##  Basic survey and requirements:
+##  1.2 Basic survey and requirements:
               Table 2: Observation from a literature survey
 |Sl.no.| Observation from Surveys| Requirements|
 |------|-------------------------|-------------|
@@ -45,6 +45,9 @@ A player is taking part in a table tennis tournament and wants to prepare even i
 |5.| Machine should be durable|
 |6.| Machine should not throw the ball at the same point|
 
+### Problem definition 1.1
+Design a semiautomatic table tennis ball throwing machine, which is easy to use, durable, portable and should able to throw at least 20 balls per min.
+
 ## 1.4 Identifying constraints:
         Table 3: Constraints identified
 
@@ -57,6 +60,9 @@ A player is taking part in a table tennis tournament and wants to prepare even i
 |5.| Range should be less than 2.74 m long and 1.525 m wide|
 |6.| Machine should work for at least 2hrs|
 
+### Problem definition version 1.2:
+Design a semiautomatic table tennis ball throwing machine, which is easy to use, durable, portable and should able to throw at least 20 balls per min. Machine should not exceed the weight of 10 Kgs, cost of the machine should be less than 5000 rupees, should have the dimension of 36cm x 39cm x 39cm, should be able to throw the ball with at least 25km/hr,  should at least work continuously for 2hrs, should have the range less than 2.74 m long and 1.525 m wide.
+
 ## 1.5 Establish functions:
         Table 3: Functions identified
 |Sl. No.| Functions|
@@ -67,6 +73,9 @@ A player is taking part in a table tennis tournament and wants to prepare even i
 |4.| Machine should be able to launch at different angles| 
 |5.| The user should be able to adjust the speed of the ball|
 |6.| Machine Should be able to measure the speed of the ball with which player hits|
+
+### Problem definition version 1.3:
+Design a semiautomatic table tennis ball throwing machine, which is easy to use, durable, portable and should able to throw at least 20 balls per min. Machine should not exceed the weight of 10 Kgs, cost of the machine should be less than 5000 rupees, should have the dimension of 36cm x 39cm x 39cm, should be able to throw the ball with at least 25km/hr,  should at least work continuously for 2hrs, should have the range less than 2.74 m long and 1.525 m wide. Machine
 
 
 
