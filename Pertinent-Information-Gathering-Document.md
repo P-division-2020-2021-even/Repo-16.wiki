@@ -9,7 +9,7 @@
    ###        * Collect information about existing products.
 
 ## 2.The Existing Solutions To The Problem:
-  ###         * Autonomous Nerf Sentry Turret
+  ###         * Autonomous Nerf Sentry Turret Airsoft.
 
 ## 3.DIY project webpages related to our project(links are given below):
 
@@ -40,7 +40,7 @@
 ## 5. The Direct Solutions Are Available For The Given Need Statements:
 
   
-##  1.Shuttlecock launching machine
+##  1.Autonomous Nerf Sentry Turret Airsoft.
 
 
    ![](https://64.media.tumblr.com/9af24814b159b4e2b7a64ec68c1ddc73/tumblr_pl2q6jWMdc1wkec1jo1_1280.jpg)
