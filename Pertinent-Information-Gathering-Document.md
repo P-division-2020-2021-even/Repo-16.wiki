@@ -40,18 +40,10 @@ A player is taking part in a table tennis tournament and wants to prepare even i
 
 
 ## 5. The Direct Solutions Are Available For The Given Need Statements:
-##    1.DIY Rocket Launcher
 
-![](https://858866.smushcdn.com/1870411/wp-content/uploads/2021/04/rocket-launcher-1.jpg?lossy=1&strip=1&webp=1)
-
-### DIY Rocket Launcher using Arduino. Using this you can control the direction as well as launch the rocket one by one using your mobile phone(citation link is provided below)DIY Rocket Launcher Components Needed
-### Rocket Launcher Arduino
-### The first thing you need is to select an Arduino board. For this project, I’ll be using this Arduino Nano 33 IoT. This enables us to control the launcher using your mobile phone. Arduino Nano 33 IOT
-### SSRS, Rockets, Matchsticks, Blade, Insulation Tape,pc, rocket mount.
-
-     * https://rootsaid.com/diy-rocket-launcher-arduino/
   
-##    2.Shuttlecock launching machine
+##    1
+.Shuttlecock launching machine
 
 
    ![](https://64.media.tumblr.com/9af24814b159b4e2b7a64ec68c1ddc73/tumblr_pl2q6jWMdc1wkec1jo1_1280.jpg)
