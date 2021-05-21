@@ -47,7 +47,25 @@ A player is taking part in a table tennis tournament and wants to prepare even i
 
    ![](https://64.media.tumblr.com/9af24814b159b4e2b7a64ec68c1ddc73/tumblr_pl2q6jWMdc1wkec1jo1_1280.jpg)
        
-###  the task was to design the launching mechanism that consists of the two DC motors, two motor arms, and the slide that guides the shuttlecock to the spinning wheels. (the citation link is provided below). Shuttlecock launcher that was built on a Machine Design Project course at Aalto University. The machine was designed and built as a group project. the task was to design the launching mechanism that consists of the two DC motors, two motor arms, and the slide that guides the shuttlecock to the spinning wheels. The largest challenge was the violent vibrations caused by the cheap unbalanced wheels.  In the end, to run the motors at half their rated voltage but the launcher worked quite nicely.
+### The aim of the project was to build a mechanical machine that utilizes a minimum of 5
+mechanical elements such as bearings, couplings and gears. The project topic was chosen
+to be a shuttlecock launching machine that is able to launch multiple shuttlecocks one after
+another. Shuttlecock machine was chosen since it was seen as an interesting topic by the
+group members and also the mechanical requirements would be easily exceeded. In
+addition to the mechanics, the machine included some electronics, but since these were not
+the main topic of the course, the electronics were made almost as simple as possible.
+The machine was first modelled using Onshape, a browser based online CAD program. After
+the design was done the needed parts were ordered and the manufacturing of other parts
+started. The machine made use of many commercial parts, as well as parts made by hand
+and by additive manufacturing. The machine consisted of two modules, the shooter
+assembly and loading assembly which could be designed and assembled in parallel. After
+the assembly was finished some testing to adjust the spinning of the shooting wheels was
+made.
+The machine has basically two functions, the loading of the shuttlecock and the shooting.
+The loading process grabs the shuttlecock from a shuttlecock tube inserted on top of the
+machine. After the shuttlecock is grabbed by the arms, the arms are moved downwards and
+the shuttlecock is dropped onto the slide. The slide guides the shuttlecock between the
+spinning wheels and the shuttlecock is shot through the wheels.
 
 
 
