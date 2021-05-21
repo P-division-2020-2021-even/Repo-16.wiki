@@ -57,8 +57,8 @@ A player is taking part in a table tennis tournament and wants to prepare even i
    *  https://viljamip.com/post/181872338458/shuttlecock-launcher-that-was-built-on-a-machine
 
  
-##  6. Calculated cost estimation for the existing solution.
-###       *  the calculated cost for DIY Rocket Launcher approximately 3500 Rs.
+##  6. Calculated cost estimation for the existing solutions.
+
 ###       *  the calculated cost for the Shuttlecock launching machine approximately 4000 Rs.
 
  
