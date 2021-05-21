@@ -61,4 +61,8 @@ Since this device fires projectiles, please use the necessary safety precautions
 
 ###       *  the calculated cost for the Shuttlecock launching machine approximately 4000 Rs.
 
+
+
+|SI.no|Components or Parts used|cost|
+|-----|------------------------|----|
  
