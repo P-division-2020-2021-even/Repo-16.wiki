@@ -43,7 +43,7 @@
 ##  1.Autonomous Nerf Sentry Turret Airsoft.
 
 
-   ![](https://64.media.tumblr.com/9af24814b159b4e2b7a64ec68c1ddc73/tumblr_pl2q6jWMdc1wkec1jo1_1280.jpg)
+  ![](https://hackster.imgix.net/uploads/attachments/341332/hackster_cOFmr1Gqm7.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
 
        
           
