@@ -47,31 +47,14 @@
 
        
           
-  The project aimed to build a mechanical machine that utilizes mini
-mechanical elements such as bearings, couplings, and gears. The project topic was chosen to 
-be a shuttlecock launching machine that can launch multiple shuttlecocks one after
-another. Shuttlecock machine was chosen since it was seen as an interesting topic by the
-group members and also the mechanical requirements would be easily exceeded. In
-addition to the mechanics, the machine included some electronics, but since these were not
-the main topic of the course, the electronics were made almost as simple as possible.
-The machine was first modelled using Onshape, a browser-based online CAD program. After
-the design was done the needed parts were ordered and the manufacturing of other parts
-started. The machine made use of many commercial parts, as well as parts made by hand
-and by additive manufacturing. The machine consisted of two modules, the shooter
-assembly and loading assembly which could be designed and assembled in parallel. After
-the assembly was finished some testing to adjust the spinning of the shooting wheels was
-made.
-The machine has basically two functions, the loading of the shuttlecock and the shooting.
-The loading process grabs the shuttlecock from a shuttlecock tube inserted on top of the
-machine. After the shuttlecock is grabbed by the arms, the arms are moved downwards and
-the shuttlecock is dropped onto the slide. The slide guides the shuttlecock between the
-spinning wheels and the shuttlecock is shot through the wheels.
+  In this project, they have to build a motion tracking airsoft (or nerf gun) turret with a Raspberry Pi 3. The gun turret is autonomous so it moves and fires the gun when it detects motion. There is also an interactive mode so that you can control it manually from your keyboard. they used an airsoft gun for this project, but you can easily modify this build to use a Nerf instead. This project is small, lightweight, and entirely battery-operated.
+
+they created two separate operation modes: Interactive and Motion Detection. Interactive allows you to control the turret remotely and stream live video. Motion Detection uses OpenCV and computer vision to track moving targets in front of the camera.
+
+Since this device fires projectiles, please use the necessary safety precautions while operating the turret. Use a Nerf gun instead if you are planning on shooting people, never an airsoft gun!
 
 
-
- 
-
-   *  https://viljamip.com/post/181872338458/shuttlecock-launcher-that-was-built-on-a-machine
+   * https://www.hackster.io/hackershack/raspberry-pi-motion-tracking-gun-turret-77fb0b
 
  
 ##  6. Calculated cost estimation for the existing solutions.
