@@ -40,7 +40,7 @@
 ## 5. The Direct Solutions Are Available For The Given Need Statements:
 
   
-##  1.Autonomous Nerf Sentry Turret Airsoft.
+##  1. Raspberry Autonomous Nerf Sentry Turret Airsoft.
 
 
   ![](https://hackster.imgix.net/uploads/attachments/341332/hackster_cOFmr1Gqm7.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
