@@ -1,7 +1,6 @@
 # Pertinent Information Gathering Document
 
 ## Need Statement: 
-A player is taking part in a table tennis tournament and wants to prepare even in the absence of the coach. So, the player wants an automatic table tennis ball launching machine.
 
 ## 1.information sources are to be searched are:
    ###        * YouTube Videos.
@@ -46,15 +45,17 @@ A player is taking part in a table tennis tournament and wants to prepare even i
 
 
    ![](https://64.media.tumblr.com/9af24814b159b4e2b7a64ec68c1ddc73/tumblr_pl2q6jWMdc1wkec1jo1_1280.jpg)
+
        
-### The aim of the project was to build a mechanical machine that utilizes a minimum of 5
-mechanical elements such as bearings, couplings and gears. The project topic was chosen
-to be a shuttlecock launching machine that is able to launch multiple shuttlecocks one after
+          
+  The project aimed to build a mechanical machine that utilizes mini
+mechanical elements such as bearings, couplings, and gears. The project topic was chosen to 
+be a shuttlecock launching machine that can launch multiple shuttlecocks one after
 another. Shuttlecock machine was chosen since it was seen as an interesting topic by the
 group members and also the mechanical requirements would be easily exceeded. In
 addition to the mechanics, the machine included some electronics, but since these were not
 the main topic of the course, the electronics were made almost as simple as possible.
-The machine was first modelled using Onshape, a browser based online CAD program. After
+The machine was first modelled using Onshape, a browser-based online CAD program. After
 the design was done the needed parts were ordered and the manufacturing of other parts
 started. The machine made use of many commercial parts, as well as parts made by hand
 and by additive manufacturing. The machine consisted of two modules, the shooter
