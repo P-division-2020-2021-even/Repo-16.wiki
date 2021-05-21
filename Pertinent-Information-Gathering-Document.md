@@ -59,7 +59,9 @@ Since this device fires projectiles, please use the necessary safety precautions
  
 ##  6. Calculated cost estimation for the existing solutions.
 
-###       *  the calculated cost for  Raspberry Autonomous Nerf Sentry Turret Airsoft toy approximately ----.
+###       *  the calculated cost for  Raspberry Autonomous Nerf Sentry Turret Airsoft toy approximately Rs.7000.(the costs of the components are given below in table)
+(engineer can minimize his expenditure by using low lost components)
+
 
 
 
