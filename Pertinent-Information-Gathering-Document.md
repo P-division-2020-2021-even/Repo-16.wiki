@@ -63,13 +63,13 @@ Since this device fires projectiles, please use the necessary safety precautions
 
 
 
-|SI.no|Components or Parts used|number of components|cost|
-|-----|------------------------|--------------------|----|
-|1|Raspberry Pi 3 Model B|1||
-|2|Electric Airsoft of Nerf Gun|1||
-|3|Logitech C210 Webcam|1||
-|4|Adafruit TB6612 Motion Motor Control Shield Board|1||
-|5|NEMA 17 Stepper Motor, 200 Steps/Rev|2||	
+|SI.no|Components or Parts used|number of components|cost|link|
+|-----|------------------------|--------------------|----|----|
+|1|Raspberry Pi 3 Model B|1|Rs.3350|https://www.amazon.in/Raspberry-Pi-Model-RASP-PI-3-Motherboard/dp/B01CD5VC92|
+|2|Electric Airsoft of Nerf Gun|1|RS.399|https://www.flipkart.com/|
+|3|Logitech C210 Webcam|1|Rs.1699|https://www.amazon.in/Logitech-960-000617-Webcam-C210/dp/B003LVZO88|
+|4|Adafruit TB6612 Motion Motor Control Shield Board|1|Rs.623|www.amazon.com/Adafruit-TB6612-Stepper-Driver-Breakout/dp/B00VY32VU|
+|5|NEMA 17 Stepper Motor, 200 Steps/Rev|2|Rs.999|https://www.amazon.in/Stepping-Bipolar-Printers-Machines-Actuators/dp/B08Z7YVFH6/|	
 |6|Single Relay|1||	
 |7|step-Up Converter|1||	
 |8|Portable Cell Phone Charger|1||
