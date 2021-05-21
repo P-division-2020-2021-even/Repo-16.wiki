@@ -56,7 +56,7 @@ A player is taking part in a table tennis tournament and wants to prepare even i
 
    ![](https://64.media.tumblr.com/9af24814b159b4e2b7a64ec68c1ddc73/tumblr_pl2q6jWMdc1wkec1jo1_1280.jpg)
        
-###  the task was to design the launching mechanism that consists of the two DC motors, two motor arms, and the slide that guides the shuttlecock to the spinning wheels. (the citation link is provided below). Shuttlecock launcher that was built on a Machine Design Project course at Aalto University. The machine was designed and built as a group project. My task was to design the launching mechanism that consists of the two DC motors, two motor arms, and the slide that guides the shuttlecock to the spinning wheels. The largest challenge was the violent vibrations caused by the cheap unbalanced wheels. Had we had a little more time we probably would have turned our own wheels on a lathe. In the end, we had to run the motors at half their rated voltage but the launcher worked quite nicely. The documentation of the project can be found here
+###  the task was to design the launching mechanism that consists of the two DC motors, two motor arms, and the slide that guides the shuttlecock to the spinning wheels. (the citation link is provided below). Shuttlecock launcher that was built on a Machine Design Project course at Aalto University. The machine was designed and built as a group project. the task was to design the launching mechanism that consists of the two DC motors, two motor arms, and the slide that guides the shuttlecock to the spinning wheels. The largest challenge was the violent vibrations caused by the cheap unbalanced wheels.  In the end, to run the motors at half their rated voltage but the launcher worked quite nicely.
 
 
 
