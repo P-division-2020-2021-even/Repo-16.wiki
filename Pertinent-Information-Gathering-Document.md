@@ -70,15 +70,12 @@ Since this device fires projectiles, please use the necessary safety precautions
 |3|Logitech C210 Webcam|1|Rs.1699|https://www.amazon.in/Logitech-960-000617-Webcam-C210/dp/B003LVZO88|
 |4|Adafruit TB6612 Motion Motor Control Shield Board|1|Rs.623|www.amazon.com/Adafruit-TB6612-Stepper-Driver-Breakout/dp/B00VY32VU|
 |5|NEMA 17 Stepper Motor, 200 Steps/Rev|2|Rs.999|https://www.amazon.in/Stepping-Bipolar-Printers-Machines-Actuators/dp/B08Z7YVFH6/|	
-|6|Single Relay|1||	
-|7|step-Up Converter|1||	
-|8|Portable Cell Phone Charger|1||
-|9|Female/Female Jumper Wires|1||	
-|10|USB-A to Micro-USB Cable|1||		
-|11|90 Degree Metal Bracket|2||
-|12|1/2" Countersink Screws|10||	
-|13|Washers|16||
-|14|M3 Screws|8||	
-|15|2' by 2', 1/4" MDF sheet|1||	
-|16|Solder|1||
+|6|Single Relay|1|Rs.200|https://www.amazon.in/	|
+|7|step-Up Converter|1|Rs.400|https://www.amazon.in/	|	
+|8|Portable Cell Phone Charger|1|Rs.200|https://www.amazon.in/|
+|9|Female/Female Jumper Wires|1|Rs.130|https://www.amazon.in/|	
+|10|USB-A to Micro-USB Cable|1|Rs.200|https://www.amazon.in/|		
+|11|90 Degree Metal Bracket|2|Rs.150|https://www.amazon.in/|
+|12|1/2" Countersink Screws|10|Rs.100|https://www.amazon.in/|
+
 
