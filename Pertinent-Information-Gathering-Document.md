@@ -1,7 +1,7 @@
 # Pertinent Information Gathering Document
 
 ## Need Statement: 
-A player is taking part in a table tennis tournament and wants to prepare even in the absence of the coach. So, the player wants a automatic table tennis ball launching machine.
+A player is taking part in a table tennis tournament and wants to prepare even in the absence of the coach. So, the player wants an automatic table tennis ball launching machine.
 
 ## 1.information sources are to be searched are:
    ###        * YouTube Videos.
@@ -42,8 +42,7 @@ A player is taking part in a table tennis tournament and wants to prepare even i
 ## 5. The Direct Solutions Are Available For The Given Need Statements:
 
   
-##    1
-.Shuttlecock launching machine
+##  1.Shuttlecock launching machine
 
 
    ![](https://64.media.tumblr.com/9af24814b159b4e2b7a64ec68c1ddc73/tumblr_pl2q6jWMdc1wkec1jo1_1280.jpg)
