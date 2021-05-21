@@ -59,7 +59,7 @@ Since this device fires projectiles, please use the necessary safety precautions
  
 ##  6. Calculated cost estimation for the existing solutions.
 
-###       *  the calculated cost for the Shuttlecock launching machine approximately ----.
+###       *  the calculated cost for  Raspberry Autonomous Nerf Sentry Turret Airsoft toy approximately ----.
 
 
 
