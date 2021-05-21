@@ -9,7 +9,7 @@
    ###        * Collect information about existing products.
 
 ## 2.The Existing Solutions To The Problem:
-  ###         * Autonomous Nerf Sentry Turret Airsoft.
+  ##        * Raspberry Autonomous Nerf Sentry Turret Airsoft.
 
 ## 3.DIY project webpages related to our project(links are given below):
 
