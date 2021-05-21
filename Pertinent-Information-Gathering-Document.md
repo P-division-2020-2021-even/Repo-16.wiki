@@ -59,10 +59,26 @@ Since this device fires projectiles, please use the necessary safety precautions
  
 ##  6. Calculated cost estimation for the existing solutions.
 
-###       *  the calculated cost for the Shuttlecock launching machine approximately 4000 Rs.
+###       *  the calculated cost for the Shuttlecock launching machine approximately ----.
 
 
 
-|SI.no|Components or Parts used|cost|
-|-----|------------------------|----|
- 
+|SI.no|Components or Parts used|number of components|cost|
+|-----|------------------------|--------------------|----|
+|1|Raspberry Pi 3 Model B|1||
+|2|Electric Airsoft of Nerf Gun|1||
+|3|Logitech C210 Webcam|1||
+|4|Adafruit TB6612 Motion Motor Control Shield Board|1||
+|5|NEMA 17 Stepper Motor, 200 Steps/Rev|2||	
+|6|Single Relay|1||	
+|7|step-Up Converter|1||	
+|8|Portable Cell Phone Charger|1||
+|9|Female/Female Jumper Wires|1||	
+|10|USB-A to Micro-USB Cable|1||		
+|11|90 Degree Metal Bracket|2||
+|12|1/2" Countersink Screws|10||	
+|13|Washers|16||
+|14|M3 Screws|8||	
+|15|2' by 2', 1/4" MDF sheet|1||	
+|16|Solder|1||
+
