@@ -9,8 +9,7 @@
    ###        * Collect information about existing products.
 
 ## 2.The Existing Solutions To The Problem:
-  ###         * Shuttlecock launching machine.
-  ###         * DIY Rocket Launcher .
+  ###         * Autonomous Nerf Sentry Turret
 
 ## 3.DIY project webpages related to our project(links are given below):
 
