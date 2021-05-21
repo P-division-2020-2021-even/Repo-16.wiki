@@ -1,5 +1,5 @@
 ## Need Statement:
-A player is taking part in a table tennis tournament and wants to prepare even in the absence of the coach. So, the player wants an automatic table tennis ball launching machine.
+
 
 ## 1.1 Question and answer
             Table 1: Questions and answers
