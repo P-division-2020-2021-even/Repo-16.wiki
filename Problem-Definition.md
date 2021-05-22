@@ -1,5 +1,5 @@
 ## Need Statement:
-
+A dart launching gun or toy is usually manual, a user needs a semi-automatic launching gun for fun. We have many valuable possessions that need protection, but we can't be everywhere at once. Luckily, using image recognition and motion detection software, we can build autonomous gun turrets to protect our most prized possessions even in our absence. 
 
 ## 1.1 Question and answer
             Table 1: Questions and answers
