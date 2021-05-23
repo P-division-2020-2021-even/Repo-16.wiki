@@ -9,7 +9,7 @@ A dart launching gun or toy is usually manual, a user needs a semi-automatic lau
 |2.|What should it launch?|A dart| Function|
 |3.|How many darts should be launched per minute?|Nearly 6|Objective|
 |4.|What should be the dimensions?|36cm x 39cm x 39cm|Constraint|
-|5.|Weight of the machine?|Should be less than 5 kgs| Constraint|
+|5.|Weight of the machine?|Should be less than 5kgs| Constraint|
 |6.|Should the machine be user-friendly?|Yes| Objective|
 |7.|Should the target point be fixed?|No| Objective|
 |8.| How much should be the cost of the machine?|Not more than 5000|Constraint|
@@ -31,7 +31,7 @@ A dart launching gun or toy is usually manual, a user needs a semi-automatic lau
 |1.| Cost| Should be built with minimum budget|
 |2.|Portability| It should be portable, small, and convenient to carry|
 |3.|Duration of work| It should work for 2hrs continuously|
-|4.|No. of balls to be thrown| 	Nearly 20|
+|4.|No. of darts to be thrown| 	Nearly 6|
 |5.| Type of machine| Semi automatic|
 
 ## 1.3 Identifying objectives:
@@ -39,14 +39,14 @@ A dart launching gun or toy is usually manual, a user needs a semi-automatic lau
 |Sl. No.| Objectives|
 |-------|-----------|
 |1.| Machine should be semi automatic|
-|2.| It should throw nearly 20 balls per min|
+|2.| It should throw nearly 6 darts per min|
 |3.| Machine should be user-friendly and easy to use|
 |4.| Machine should be portable, small, and convenient to carry|
 |5.| Machine should be durable|
-|6.| Machine should not throw the ball at the same point|
+|6.| Machine should not throw the dart at the same point|
 
 ### Problem definition 1.1
-Design a semiautomatic table tennis ball throwing machine, which is easy to use, durable, portable, and should able to throw at least 20 balls per min.
+Design a semiautomatic dart throwing machine, which is easy to use, durable, portable, and should able to throw at least 6 darts per min.
 
 ## 1.4 Identifying constraints:
         Table 3: Constraints identified
@@ -54,28 +54,26 @@ Design a semiautomatic table tennis ball throwing machine, which is easy to use,
 |Sl. No.| Constraints|
 |-------|------------|
 |1.| Machine should have dimension 36cm x 39cm x 39cm|
-|2.| Weight of machine should not exceed 10kgs|
+|2.| Weight of machine should not exceed 5kgs|
 |3.| Cost of the machine should not be more than 5000 rupees|
-|4.| Speed of the ball should be at least 25km/hr|
-|5.| Range should be less than 2.74 m long and 1.525 m wide|
+|4.| Speed of the ball should be at least 22km/h|
+|5.| Range should be less than 20 feet|
 |6.| Machine should work for at least 2hrs|
 
 ### Problem definition version 1.2:
-Design a semiautomatic table tennis ball throwing machine, which is easy to use, durable, portable, and should able to throw at least 20 balls per min. The machine should not exceed the weight of 10 Kgs, the cost of the machine should be less than 5000 rupees, should have the dimension of 36cm x 39cm x 39cm, should be able to throw the ball with at least 25km/hr,  should at least work continuously for 2hrs, should have the range less than 2.74 m long and 1.525 m wide.
+Design a semiautomatic dart launching machine, which is easy to use, durable, portable, and should able to throw at least 6 darts per min. The machine should not exceed the weight of 5 Kgs, the cost of the machine should be less than 5000 rupees, should have the dimension of 36cm x 39cm x 39cm, should be able to throw the darts with at least 22km/h,  should at least work continuously for 2hrs, should have the range less than 20 feet.
 
 ## 1.5 Establish functions:
         Table 3: Functions identified
 |Sl. No.| Functions|
 |-------|----------|
-|1.| It should launch a table tennis ball|
-|2.| Machine should be able to generate topspin, backspin, as well as any combination of those and side spin|
-|3.| It should indicate if there is no ball in the machine|
-|4.| Machine should be able to launch a ball at different angles| 
-|5.| The user should be able to adjust the speed of the ball|
-|6.| Machine Should be able to measure the speed of the ball with which player hits|
+|1.| It should launch a dart|
+|2.| Machine should stand on tripod stand|
+|3.| It should indicate if there is no dart in the machine|
+|4.| Machine should be able to launch a dart at different angles| 
 
 ### Problem definition version 1.3:
-Design a semiautomatic table tennis ball throwing machine, which is easy to use, durable, portable, and should throw at least 20 balls per min. The machine should not exceed the weight of 10 Kgs, the cost of the machine should be less than 5000 rupees, should have the dimension of 36cm x 39cm x 39cm, should be able to throw the ball with at least 25km/hr,  should at least work continuously for 2hrs, should have the range less than 2.74 m long and 1.525 m wide. The machine should be able to generate topspin, backspin, as well as any combination of those and sidespin, should be able to indicate if there is no ball in the machine, should be able to launch at different angles, should be able to measure the speed of the ball with which the player hits, should be able to adjust the speed of the ball.
+Design a semiautomatic dart launching machine, which is easy to use, durable, portable, and should throw at least 6 darts per min. The machine should not exceed the weight of 5Kgs, the cost of the machine should be less than 5000 rupees, should have the dimension of 36cm x 39cm x 39cm, should be able to throw the dart with at least 22km/h,  should at least work continuously for 2hrs, should have the range less than 20 feet. should be able to indicate if there is no dart in the machine, should be able to launch at different angles.
 
 
 
