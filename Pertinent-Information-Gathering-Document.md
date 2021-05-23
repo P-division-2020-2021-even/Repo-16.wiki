@@ -1,6 +1,6 @@
 # Pertinent Information Gathering Document
-### A dart launching gun or toy is usually manual, a user needs a semi-automatic launching gun for fun. 
-## Need Statement: 
+
+## Need Statement:A dart launching gun or toy is usually manual, a user needs a semi-automatic launching gun for fun.
 
 ## 1.information sources are to be searched are:
    ###        * YouTube Videos.
