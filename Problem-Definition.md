@@ -6,23 +6,23 @@ A dart launching gun or toy is usually manual, a user needs a semi-automatic lau
 |Sr No.| QUESTIONS | ANSWERS | OBJECT/FUNCTION/CONSTRAINT|
 |------|-----------|---------|---------------------------|
 |1.|Should the machine be automatic or semi-automatic?|Semi automatic| Objective|
-|2.|What should it launch?|A table tennis ball| Function|
-|3.|How many balls should be launched per minute?|Nearly 20|Objective|
+|2.|What should it launch?|A dart| Function|
+|3.|How many darts should be launched per minute?|Nearly 6|Objective|
 |4.|What should be the dimensions?|36cm x 39cm x 39cm|Constraint|
-|5.|Weight of the machine?|Should be less than 10 kgs| Constraint|
+|5.|Weight of the machine?|Should be less than 5 kgs| Constraint|
 |6.|Should the machine be user-friendly?|Yes| Objective|
-|7.|Should the falling point be fixed?|No| Objective|
+|7.|Should the target point be fixed?|No| Objective|
 |8.| How much should be the cost of the machine?|Not more than 5000|Constraint|
-|9.|Should the ball spin?|Should generate topspin, backspin, as well as any combination of those and side spin| Function|
+|9.|what should the machine body stand on?|tripod stand| Function|
 |10.|Should it be portable or fixed?|It should be portable, small, and convenient to carry| Objective|
-|11.|What should be the speed of the ball?|At least 25km/hr| Constraint|
-|12.|What should be the range?|2.74 m long and 1.525 m wide | Constraint|
+|11.|What should be the speed of the dart?|At least 22km/hr| Constraint|
+|12.|What should be the range?|approximately 20 feet| Constraint|
 |13.|How long should the machine work?|It should work for 2hrs continuously| Constraint|
-|14.|Should it indicate the end of balls?|It should indicate if there is no ball in the machine| Function|
+|14.|Should it indicate the end of darts?|It should indicate if there is no dart in the machine| Function|
 |15.|Should it be durable?|Yes| Objective|
 |16.|Should it launch at an angle?|Yes| Function|
-|17.|Should be able to adjust the speed of the ball?|Yes| Function|
-|18.|Should be able to measure the speed of the ball with which player hits?| Yes| Function|
+|17.|Should the dart be shot continuous?|Yes| Function|
+|18.|This device is suitable for which age group?| 6-12 years| objective|
 
 ##  1.2 Basic survey and requirements:
               Table 2: Observation from a literature survey
