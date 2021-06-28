@@ -17,6 +17,7 @@
 ##    6.Motor Bracket
    ![](https://github.com/P-division-2020-2021-even/Repo-16/blob/main/Screenshot%20(107).png?raw=true)
 ##    7.Motor Roller
+![](https://github.com/P-division-2020-2021-even/Repo-16/blob/main/Screenshot%20(109).png)
    
    
    
