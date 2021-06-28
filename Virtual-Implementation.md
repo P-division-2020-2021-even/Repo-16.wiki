@@ -15,5 +15,6 @@
 ##    5.magazine with Barrel
    ![](https://github.com/P-division-2020-2021-even/Repo-16/blob/main/Screenshot%20(105).png)
 ##    6.Motor Bracket
+   ![](https://github.com/P-division-2020-2021-even/Repo-16/blob/main/Screenshot%20(107).png?raw=true)
    
    
