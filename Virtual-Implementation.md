@@ -12,3 +12,5 @@
 
 ##     4.Recoil Arm
   ![](https://github.com/P-division-2020-2021-even/Repo-16/blob/main/Screenshot%20(102).png)
+##    5.magazine with Barrel
+   
