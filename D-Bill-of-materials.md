@@ -1,4 +1,4 @@
-#  5.3 Bill Of Materials
+#  5.4 Bill Of Materials
 |SL. NO.|PART NAME|MATERIAL FROM WHICH THE PART IS MADE|DESCRIPTION OF THE PART|QUANTITY|SUBSYSTEM|
 |-------|---------|------------------------------------|-----------------------|--------|---------|
 |1|AURDINO NANO|-|18*45mm PCB POWER CONSUMPTION 19 mA|1|
