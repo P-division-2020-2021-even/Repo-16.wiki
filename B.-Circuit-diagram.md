@@ -1,4 +1,4 @@
-#  5.4 Circuit Diagram
+#  5.2 Circuit Diagram
 
 ### Storage subsystem 
 ![](https://github.com/P-division-2020-2021-even/Repo-16/blob/d36d1d032079271ea1b3acc2811112eb7371950e/28.07.2021_13.58.50_REC.png)
