@@ -85,3 +85,9 @@ I = 1800 + 5850
 I = 7650 mAh
 
 ## I = 7.65 Ah
+
+
+ 
+In the market, the perfect adapter of 7.65 v which can not be available so we use the Adapter will be at least 720mA @ 12V 
+
+So, We choose the Adaptor with 1A @ 12V 
